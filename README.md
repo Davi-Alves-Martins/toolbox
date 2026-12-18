@@ -7,7 +7,7 @@ Uma pequena caixa de ferramentas em Python: funções simples e independentes, c
 | Status | Função | Arquivo | O que faz | Exemplo |
 |:---:|---|---|---|---|
 | ✅ | `soma_ate(n)` | `src/soma.py` | Soma todos os inteiros de 1 até `n`, inclusive | `soma_ate(4)` → `10` |
-| ⬜ | `eh_par(n)` | `src/par.py` | Diz se `n` é par, inclusive para negativos | `eh_par(-2)` → `True` |
+| ✅ | `obter_paridade(n)` | `src/paridade.py` | Diz se `n` é par ou impar, inclusive para negativos | `obter_paridade(-2)` → `True` |
 | ⬜ | `inverter(texto)` | `src/inverter.py` | Devolve o texto de trás para frente, usando loop | `inverter("python")` → `"nohtyp"` |
 | ⬜ | `contar_vogais(texto)` | `src/vogais.py` | Conta as vogais, sem diferenciar maiúsculas de minúsculas | `contar_vogais("AEIOU aeiou")` → `10` |
 | ⬜ | `dividir(a, b)` | `src/divisao.py` | Devolve o quociente e o resto da divisão inteira | `dividir(-17, 5)` → `(-4, 3)` |
@@ -22,7 +22,7 @@ toolbox/
 ├── .gitignore
 └── src/
     ├── soma.py
-    ├── par.py
+    ├── paridade.py
     ├── inverter.py
     ├── vogais.py
     └── divisao.py
