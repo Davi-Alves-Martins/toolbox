@@ -11,7 +11,7 @@ Uma pequena caixa de ferramentas em Python: funções simples e independentes, c
 | ✅ | `inverter(texto)` | `src/inverter.py` | Devolve o texto ou número de trás para frente. | `inverter("python")` → `"nohtyp"` |
 | ✅ | `contar_vogais(texto)` | `src/vogais.py` | Conta as vogais, sem diferenciar maiúsculas de minúsculas | `contar_vogais("AEIOU aeiou")` → `10` |
 | ✅ | `dividir(a, b)` | `src/divisao.py` | Devolve o quociente e o resto da divisão inteira | `dividir(-17, 5)` → `(-4, 3)` |
-| ⬜ | `maior_de_tres(a, b, c)` | `src/maior.py` | Devolve o maior dos três números, sem usar max() | `maior_de_tres(1, 5, 3)` → `5` |
+| ✅ | `maior_de_tres(a, b, c)` | `src/maior.py` | Devolve o maior dos três números, sem usar max() | `maior_de_tres(1, 5, 3)` → `5` |
 | ⬜ | `fatorial(n)` | `src/fatorial.py` | Devolve n! (o fatorial de 0 é 1) | `fatorial(5)` → `120` |
 | ⬜ | `palindromo(texto)` | `src/palindromo.py` | Diz se o texto é igual de trás para frente, ignorando maiúsculas e espaços | `palindromo("Arara")` → `True` |
 | ⬜ | `primo(n)` | `src/primo.py` | Diz se n é primo (1 e números menores não são) | `primo(97)` → `True` |
