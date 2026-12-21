@@ -14,7 +14,7 @@ Uma pequena caixa de ferramentas em Python: funções simples e independentes, c
 | ✅ | `maior_de_tres(a, b, c)` | `src/maior.py` | Devolve o maior dos três números, sem usar max() | `maior_de_tres(1, 5, 3)` → `5` |
 | ✅ | `fatorial(n)` | `src/fatorial.py` | Devolve n! (o fatorial de 0 é 1) | `fatorial(5)` → `120` |
 | ✅ | `palindromo(texto)` | `src/palindromo.py` | Diz se o texto é igual de trás para frente, ignorando maiúsculas e espaços | `palindromo("Arara")` → `True` |
-| ⬜ | `primo(n)` | `src/primo.py` | Diz se n é primo (1 e números menores não são) | `primo(97)` → `True` |
+| ✅ | `primo(n)` | `src/primo.py` | Diz se n é primo (1 e números menores não são) | `primo(97)` → `True` |
 | ⬜ | `binario(n)` | `src/binario.py` | Converte decimal em binário, devolvendo uma string, sem usar bin() | `binario(10)` → `"1010"` |
 
 Legenda: ✅ pronta e testada, ⬜ em andamento.
