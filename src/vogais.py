@@ -4,9 +4,9 @@ def contar_vogais(texto):
     for letra in texto:
         for vogal in vogais:
             if letra.lower() == vogal:
-                contador = contador + 1
+                contador += 1
             
-    print(f"O seu texto possui {contador} vogais!")
+    return contador
 
 
-contar_vogais("Ola, mundo!")
+print(contar_vogais("Ola, mundo!"))
