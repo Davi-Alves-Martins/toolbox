@@ -9,9 +9,9 @@ def primo(n):
     
 
     if divisivel == 2:
-        print(True)
+        return True
     else:
-        print(False)
+        return False
 
 
-primo(97)
+print(primo(97))
