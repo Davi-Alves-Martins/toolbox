@@ -1,6 +1,8 @@
 def dividir(a, b):
     quociente = a // b
     resto = a % b
-    print(f"{a} / {b}\nResultado inteiro da divisão: {quociente}\nResto da divisão: {resto}")
+    resultado = quociente, resto
+    return resultado
+    
 
-dividir(-17, 5)
+print(dividir(-17, 5))
