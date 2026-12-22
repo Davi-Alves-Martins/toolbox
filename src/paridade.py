@@ -1,8 +1,7 @@
 def obter_paridade(numero):
     if numero % 2 == 0:
-        print("O número é par")
+        return True
     else:
-        print("O número é impar")
-    return numero    
+        return False    
 
-obter_paridade(10)
+print(obter_paridade(10))
