@@ -4,7 +4,7 @@ def fatorial(n):
             fatoriando *= numero
 
 
-    print(fatoriando)
+    return fatoriando
     
 
-fatorial(5)
+print(fatorial(5))
