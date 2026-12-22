@@ -1,9 +1,9 @@
 def palindromo(texto):
     invertido = texto.lower()[::-1]
     if texto.lower() == invertido:
-        print("Esse texto é um palindromo!")
+        return True
     else:
-        print("Esse texto não é um palindromo")
+        return False
 
-palindromo("TENET")
+print(palindromo("TENET"))
     
