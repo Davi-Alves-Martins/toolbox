@@ -22,7 +22,7 @@ Uma pequena caixa de ferramentas em Python: funções simples e independentes, c
 | ⬜ | `cifra_cesar(texto, deslocamento)` | `src/cifra_cesar.py` | Desloca cada letra minúscula pelo alfabeto, e o resto fica igual. Deve funcionar com deslocamento negativo | `cifra_cesar("abc xyz", 3) → "def abc"` |
 | ⬜ | `forca_senha(senha)` | `src/force_senha.py` | Dá 1 ponto para cada item: 8+ caracteres, dígito, maiúscula, minúscula e símbolo (caractere que não é letra nem número). 0 a 2 pontos é "fraca", 3 a 4 é "média", 5 é "forte" | `forca_senha("Abcdef1!") → "forte"` |
 | ⬜ | `contar_letra(texto, letra)` | `src/contar_letra.py` | Conta quantas vezes a letra aparece, ignorando maiúsculas | `contar_letra("Banana", "a") → 3` |
-Legenda: ✅ pronta e testada, ⬜ em andamento.
+| Legenda: | ✅ pronta e testada, ⬜ em andamento.
 
 ## Estrutura
 
