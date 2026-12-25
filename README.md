@@ -17,7 +17,7 @@ Uma pequena caixa de ferramentas em Python: funções simples e independentes, c
 | ✅ | `primo(n)` | `src/primo.py` | Diz se n é primo (1 e números menores não são) | `primo(97)` → `True` |
 | ✅ | `binario(n)` | `src/binario.py` | Converte decimal em binário, devolvendo uma string, sem usar bin() | `binario(10)` → `"1010"` |
 | ✅ | `binario(n)` | `src/binario.py` | Converte decimal em binário, devolvendo uma string, sem usar bin() | `binario(10)` → `"1010"` |
-| ⬜ | `	binario_para_decimal(texto)` | `src/bina_decimal()` | Converte binário (string) em decimal | `binario_para_decimal("1010")´ → 10` |
+| ⬜ | `	binario_para_decimal(texto)` | `src/bina_decimal.py` | Converte binário (string) em decimal | `binario_para_decimal("1010")´ → 10` |
 | ⬜ | `hosts_utilizaveis(prefixo)` | `src/hutilizaeveis.py` | Devolve quantos hosts um prefixo comporta: 2^(32 − prefixo) − 2. Para /31 e /32, devolva 0 |
 | ⬜ | `cifra_cesar(texto, deslocamento)` | `src/cifra_cesar.py` | Desloca cada letra minúscula pelo alfabeto, e o resto fica igual. Deve funcionar com deslocamento negativo | `cifra_cesar("abc xyz", 3) → "def abc"` |
 | ⬜ | `forca_senha(senha)` | `src/force_senha.py` | Dá 1 ponto para cada item: 8+ caracteres, dígito, maiúscula, minúscula e símbolo (caractere que não é letra nem número). 0 a 2 pontos é "fraca", 3 a 4 é "média", 5 é "forte" | `forca_senha("Abcdef1!") → "forte"` |
