@@ -16,7 +16,12 @@ Uma pequena caixa de ferramentas em Python: funções simples e independentes, c
 | ✅ | `palindromo(texto)` | `src/palindromo.py` | Diz se o texto é igual de trás para frente, ignorando maiúsculas e espaços | `palindromo("Arara")` → `True` |
 | ✅ | `primo(n)` | `src/primo.py` | Diz se n é primo (1 e números menores não são) | `primo(97)` → `True` |
 | ✅ | `binario(n)` | `src/binario.py` | Converte decimal em binário, devolvendo uma string, sem usar bin() | `binario(10)` → `"1010"` |
-
+| ✅ | `binario(n)` | `src/binario.py` | Converte decimal em binário, devolvendo uma string, sem usar bin() | `binario(10)` → `"1010"` |
+| ⬜ | `	binario_para_decimal(texto)` | `src/bina_decimal()` | `Converte binário (string) em decimal | `binario_para_decimal("1010")´ → 10` |
+| ⬜ | `hosts_utilizaveis(prefixo)` | `src/hutilizaeveis.py` | ´Devolve quantos hosts um prefixo comporta: 2^(32 − prefixo) − 2. Para /31 e /32, devolva 0` |
+| ⬜ | `binario(n)` | `src/binario.py` | Converte decimal em binário, devolvendo uma string, sem usar bin() | `binario(10)` → `"1010"` |
+| ⬜ | `binario(n)` | `src/binario.py` | Converte decimal em binário, devolvendo uma string, sem usar bin() | `binario(10)` → `"1010"` |
+| ⬜ | `binario(n)` | `src/binario.py` | Converte decimal em binário, devolvendo uma string, sem usar bin() | `binario(10)` → `"1010"` |
 Legenda: ✅ pronta e testada, ⬜ em andamento.
 
 ## Estrutura
