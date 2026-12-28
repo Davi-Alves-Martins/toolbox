@@ -23,8 +23,6 @@ def binario_para_decimal(binario):
     decimal = 0
     for numero in lista_resultado:
         decimal = decimal + numero
-        
+    return decimal
 
-    print(decimal)
-
-binario_para_decimal("101111")
+print(binario_para_decimal("101111"))
