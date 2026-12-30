@@ -43,7 +43,7 @@ toolbox/
 Clone o repositório e teste uma função direto do terminal, na pasta raiz:
 
 ```bash
-git clone git@github.com:SEU_USUARIO/toolbox.git
+git clone git@github.com:Davi-Alves-Martins/toolbox.git
 cd toolbox
 python3 -c "from src.soma import soma_ate; print(soma_ate(4))"
 ```
