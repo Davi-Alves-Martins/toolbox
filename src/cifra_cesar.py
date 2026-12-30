@@ -7,14 +7,14 @@ def cifra_cesar(texto, deslocamento):
     ]
 
     resultado = ""
-    for letra in texto:
-        for alfa in alfabeto:
-            if letra.lower() == alfa:
-                la = alfabeto.index(alfa) - deslocamento
-                resultado += alfabeto[la]
+    for letra in texto.lower():
+        if letra in alfabeto:
+            posicao = (alfabeto.index(letra) - deslocamento) % 26
+            resultado += alfabeto[posicao]
+        else:
+            resultado += letra
                     
-
     return resultado
     
 
-print(cifra_cesar("davi", 10))
+print(cifra_cesar("Davi", -10))
